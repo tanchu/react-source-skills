@@ -45,6 +45,7 @@ export default nextConfig;
 | --- | --- | --- |
 | `root` | none (absolute paths) | Set to `process.cwd()`. |
 | `overlay` | `false` | Alt + click to copy, `window.__REACT_SOURCE__` for agents. |
+| `overlayDisableKey` | — | With `overlay` on: a cookie, sessionStorage or localStorage entry with this name turns Alt + hover and Alt + click off at runtime (`__REACT_SOURCE__` keeps working). For tests or apps that use Alt + click themselves. |
 | `preferCallSite` | `false` | Wrappers that spread props point to where they are used. |
 | `excluded` | `[]` | Component or element names to skip, case-insensitive. |
 | `libraries` | tag all | Tag only components imported from these packages (HTML elements are always tagged). |
