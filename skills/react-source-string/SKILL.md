@@ -78,6 +78,7 @@ In every setup:
 
 1. Enable the plugin in development only. The overlay code must not reach production.
 2. Turn on `overlay: true` so the user gets Alt + click and you get `__REACT_SOURCE__`.
+   If the app or its end-to-end tests use Alt + click themselves, also set `overlayDisableKey` to a key name. While a cookie, sessionStorage or localStorage entry with that name exists, the overlay ignores Alt; a test sets it with `page.addInitScript(() => localStorage.setItem("<key>", "1"))`.
 3. Turn on `preferCallSite: true` when the app renders shared wrappers (`<Button>`, `<Card>`) that spread their props onto a DOM element. References then point to the page that uses the wrapper.
 4. Add this rule to the project's `AGENTS.md` or `CLAUDE.md` (create `AGENTS.md` if neither exists):
 
